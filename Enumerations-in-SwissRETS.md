@@ -10,8 +10,9 @@ Categories should answer the question _«How is this listing built?»_ or _«Wha
 
 Utilities represent the possible utilisation of a property. It should answer questions such as:
 
-*   can i live here (residential),
-*   is it to perform services (commercial), or kann I grow crops there (agricultural)?
+*  can i live here? (residential)
+*  is it to perform services? (commercial)
+*  or kann I grow crops there? (agricultural)
 
 ## Features
 
