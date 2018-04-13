@@ -6,6 +6,15 @@ However, these definitions need to be listed and explained in more detail outsid
 
 Categories should answer the question _«How is this listing built?»_ or _«What structure does it have?»_. This should not be confused with utilities.
 
+```xml
+<export>
+  <properties>
+    <property id="#">
+      <categories>
+        <category>house</category>
+        <category>penthouse</category>
+```
+
 [Term list & Translations](https://casasoft.ch/swissrets/#/enums/categories)
 
 ## Utilities
@@ -16,11 +25,29 @@ Utilities represent the possible utilization of a property. It should answer que
 *  Is it to perform services? (commercial)
 *  Can I grow crops there? (agricultural)
 
+```xml
+<export>
+  <properties>
+    <property id="#">
+      <utilities>
+        <utility>residential</utility>
+        <utility>commercial</utility>
+```
+
 [Term list & Translations](https://casasoft.ch/swissrets/#/enums/utilities)
 
 ## Features
 
 Features are boolean type values that simply imply if a propery `has-` `is-` or is `on-` something.
+
+```xml
+<export>
+  <properties>
+    <property id="#">
+      <features>
+        <feature>has-elevator</feature>
+        <feature>is-animal-friendly</feature>
+```
 
 [Term list & Translations](https://casasoft.ch/swissrets/#/enums/features)
 
@@ -29,5 +56,14 @@ Features are boolean type values that simply imply if a propery `has-` `is-` or 
 Numeric values is a collection of data points that can be represented as float or integer values.
 
 Every `slug` has a imlicit `unit` such as `m²` or `Kg` associated to it, unless it represents a simple count, at which point it does not have a `unit`. These almost always correspond with SI entities.
+
+```xml
+<export>
+  <properties>
+    <property id="#">
+      <numericValues>
+        <value key="number_of_rooms">2.5</value>
+        <value key="area_bwf">200</value>
+```
 
 [Term list & Translations](https://casasoft.ch/swissrets/#/enums/numvals)
