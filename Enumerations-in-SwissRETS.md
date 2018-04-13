@@ -1,6 +1,6 @@
-To avoid creating an overcomplex XML by defining hundrets of elements, SwissRETS ops to use certain enumeration groups to simplify the export/import process.
+To avoid creating an overcomplex XML by defining hundreds of elements, SwissRETS ops to use certain enumeration groups to simplify the export/import process.
 
-However, these deffinitions need to be listen and explained in more detail outside of the realm of the xsd, to make clear what these Settings actualy mean and which <var>slug</var>s can be parsed.
+However, these definitions need to be listed and explained in more detail outside of the realm of the xsd, to make clear what these Settings actually mean and which <var>slug</var>s can be parsed.
 
 ## Categories
 
@@ -10,9 +10,9 @@ Categories should answer the question _«How is this listing built?»_ or _«Wha
 
 Utilities represent the possible utilisation of a property. It should answer questions such as:
 
-*  can i live here? (residential)
-*  is it to perform services? (commercial)
-*  or kann I grow crops there? (agricultural)
+*  Can I live here? (residential)
+*  Is it to perform services? (commercial)
+*  Can I grow crops there? (agricultural)
 
 ## Features
 
@@ -20,6 +20,6 @@ Features are boolean type values that simply imply if a propery <var>has-</var> 
 
 ## Numeric Values
 
-Numeric Values is a collection of data points that can be represented as float or integer values.
+Numeric values is a collection of data points that can be represented as float or integer values.
 
 Every <var>slug</var> has a imlicit <var>unit</var> such as <var>m²</var> or <var>Kg</var> assisiated to it, unless it represents a simple count, at which point it does not have a <var>unit</var>. These almost always correspond with SI entities.
