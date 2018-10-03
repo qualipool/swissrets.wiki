@@ -15,7 +15,7 @@ Categories should answer the question _«How is this listing built?»_ or _«Wha
         <category>penthouse</category>
 ```
 
-[Term list & Translations](https://casasoft.ch/swissrets/#/enums/categories)
+[Term list & Translations](https://casasoft.ch/swissrets/index.html#/enums/categories)
 
 ## Utilities
 
@@ -34,7 +34,7 @@ Utilities represent the possible utilization of a property. It should answer que
         <utility>commercial</utility>
 ```
 
-[Term list & Translations](https://casasoft.ch/swissrets/#/enums/utilities)
+[Term list & Translations](https://casasoft.ch/swissrets/index.html#/enums/utilities)
 
 ## Features
 
@@ -49,7 +49,7 @@ Features are boolean type values that simply imply if a propery `has-` `is-` or 
         <feature>is-animal-friendly</feature>
 ```
 
-[Term list & Translations](https://casasoft.ch/swissrets/#/enums/features)
+[Term list & Translations](https://casasoft.ch/swissrets/index.html#/enums/features)
 
 ## Numeric Values
 
@@ -66,4 +66,4 @@ Every `slug` has a imlicit `unit` such as `m²` or `Kg` associated to it, unless
         <value key="area_bwf">200</value>
 ```
 
-[Term list & Translations](https://casasoft.ch/swissrets/#/enums/numvals)
+[Term list & Translations](https://casasoft.ch/swissrets/index.html#/enums/numvals)
