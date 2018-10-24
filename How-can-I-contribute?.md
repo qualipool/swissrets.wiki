@@ -2,11 +2,18 @@ Defined here is the process at**** wich new features and alterations are conside
 
 If you have general questions, new feature proposals, or change requests simply create a new Github issue.
 
-Issues will fall under these categories:
+## Issues will fall under these categories:
 
 * **feature-request**: Please add feature X I need it for Y...
 * **change-request**: X appears to be wrong or not good enough could we change it like so...
 *
+*
+
+## Issues will have to following statuses
+
+* **nothing**: It has not been formalized yet
+*
+* **proposal**: The problem is formalized enough and has a proposal how it could be changed or added with examples.
 *
 
 ## Rules
