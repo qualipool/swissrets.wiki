@@ -1,8 +1,10 @@
 Welcome to SwissRETS documentation
 
 ## Using SwissRETS
-- [Base Structure](Base-structure) describes the overall structure of the XML
-- [Enumerations](Enumerations) a list of Enumeration choices that each property can have. Categories, Utilities, Features, and NumericValues.
+- [Base Structure](Base-structure)
+  Describes the overall structure of the XML
+- [Enumerations](Enumerations)
+  A list of Enumeration choices that each property can have. Categories, Utilities, Features, and NumericValues.
 
 ## Submitting a change request or an idea
 1. Go to the [new issue page](https://github.com/qualipool/swissrets/issues/new/choose)
@@ -12,4 +14,4 @@ Welcome to SwissRETS documentation
 1. Submit
 
 ## Contributing
-Developers please check our (contribution guide)[https://github.com/qualipool/swissrets/blob/master/CONTRIBUTING.md]
+Developers please check our [contribution guide](https://github.com/qualipool/swissrets/blob/master/CONTRIBUTING.md)
