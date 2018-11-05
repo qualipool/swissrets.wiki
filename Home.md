@@ -5,7 +5,8 @@ Welcome to SwissRETS documentation
   Describes the overall structure of the XML
 - [Enumerations](Enumerations)  
   A list of Enumeration choices that each property can have. Categories, Utilities, Features, and NumericValues.
-- [Changelog](https://github.com/qualipool/swissrets/releases) 
+- [Changelog](https://github.com/qualipool/swissrets/releases)  
+  Complete release history and migration paths for braking changes
 - [FAQ](FAQ)  
   Answers for frequently asked questions 
 
