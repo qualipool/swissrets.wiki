@@ -1,9 +1,9 @@
 Welcome to SwissRETS documentation
 
 ## Using SwissRETS
-- [Base Structure](Base-structure)
+- [Base Structure](Base-structure)  
   Describes the overall structure of the XML
-- [Enumerations](Enumerations)
+- [Enumerations](Enumerations)  
   A list of Enumeration choices that each property can have. Categories, Utilities, Features, and NumericValues.
 
 ## Submitting a change request or an idea
