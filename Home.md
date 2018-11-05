@@ -1,4 +1,4 @@
-## [Base Structure](Base-structure.md)
+## [Base Structure](Base-structure)
 Describes the overall structure of the XML
 
 ## [Enumerations](https://github.com/qualipool/swissrets/wiki/Enumerations-(Categories,-Utilities,-Features,-NumericValues))
