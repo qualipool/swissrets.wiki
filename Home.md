@@ -9,7 +9,7 @@ SwissRETS is a swiss real estate transfer standard. It aims to be a consistent a
 SwissRETS is currently within the suggestion stage.
 
 ## Using SwissRETS
-1. [The schema](https://github.com/qualipool/swissrets/blob/master/schema/schema.xsd)
+1. [The schema](https://github.com/qualipool/swissrets/blob/master/schema/schema.xsd)  
    XML schema definition of SwissRETS
 1. [Base Structure](Base-structure)  
    Describes the overall structure of the XML
