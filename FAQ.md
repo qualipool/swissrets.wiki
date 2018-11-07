@@ -1,6 +1,6 @@
 General questions and answers that have not found their place in de documentation yet get placed here.
 
-**How can I send videos**
+**How can I declare videos**
 
 Videos are best sent through "youtube" links within the `<urls>` section. That way publishers can decide to embed them. Other online video providers such as "vimeo" will be added in the future.
 
