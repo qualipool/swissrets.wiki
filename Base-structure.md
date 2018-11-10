@@ -52,14 +52,14 @@ Example XML structure (Properties)
       <grossPrice>1450</grossPrice>
       <features>
         <feature>has-nice-view</feature>
-                <feature>has-cabletv</feature>
-                <feature>has-parking</feature>
+        <feature>has-cabletv</feature>
+        <feature>has-parking</feature>
         <!-- ... -->
       </features>
       <numericValues>
         <value key="number_of_apartments">3</value>
-                <value key="volume_gva">3432</value>
-                <value key="area_sia_gsf">4350</value>
+        <value key="volume_gva">3432</value>
+        <value key="area_sia_gsf">4350</value>
         <!-- ... -->
       </numericValues>
       <categories>
@@ -115,9 +115,8 @@ projects
   < units
     - property
     < details
-        < descriptions
+      < descriptions
     < properties
-
 ```
 
 Example XML structure (Projects)
