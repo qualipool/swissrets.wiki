@@ -11,6 +11,8 @@ SwissRETS is currently within the suggestion stage.
 ## Using SwissRETS
 1. [The schema](https://github.com/qualipool/swissrets/blob/master/schema/schema.xsd)  
    XML schema definition of SwissRETS
+1. [Documentation](https://github.com/qualipool/swissrets/blob/master/schema/schema.xsd)  
+   Generated documentation for exploring the schema interactively.
 1. [Base Structure](Base-structure)  
    Describes the overall structure of the XML
 1. [Enumerations](Enumerations)  
