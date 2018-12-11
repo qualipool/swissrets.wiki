@@ -11,10 +11,11 @@ SwissRETS is currently within the suggestion stage.
 ## Using SwissRETS
 1. [Documentation](https://swissrets.ch/docs/noNamespace/)  
    Generated documentation for exploring [the schema](https://github.com/qualipool/swissrets/blob/master/schema/schema.xsd) interactively.
-1. [Base Structure](Base-structure)  
-   Describes the overall structure of the XML
-1. [Enumerations](Enumerations)  
-   A list of options that properties can have, such as: Categories, Utilities, Features, and NumericValues.
+1. Documentation of some details
+   - [utilizations](./Utilizations) - Main grouping for properties
+   - [categories](./Categories) - Sub grouping properties
+   - TODO [SIA-areas](./SIA-areas) - area definitions according to [SIA 416](http://www.svkg.ch/)
+   - TODO [State-machines](./State-machines) - offer type, availability and status
 1. [Changelog](https://github.com/qualipool/swissrets/releases)  
    Complete release history and migration paths for braking changes
 1. [FAQ](FAQ)  
