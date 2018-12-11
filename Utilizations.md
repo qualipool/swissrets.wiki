@@ -3,7 +3,7 @@ Utilizations are the main grouping of properties. They're considered as the supe
 ### Example translations
 
 key | fr | en | de | it
-:--- | :--- | :--- | :---
+:--- | :--- | :--- | :--- | :---
 agricultural | Agriculture | Agricultural | Landwirtschafts&#173;betrieb | Agricoltura
 building | Bâtiment | Building | Bauen | Costruzione
 commercial | Commerce | Commercial | Gewerbe | Commerciale
