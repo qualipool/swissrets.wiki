@@ -9,7 +9,7 @@ SwissRETS is a swiss real estate transaction standard. It's main goal ist to sta
 SwissRETS is currently within the suggestion stage.
 
 ## Using SwissRETS
-1. Generated [documentation](https://swissrets.ch/docs/noNamespace/) for exploring [the schema](https://github.com/qualipool/swissrets/blob/master/schema/schema.xsd) interactively.
+1. [Generated documentation](https://swissrets.ch/docs/noNamespace/) to explore the [schema.xsd](https://github.com/qualipool/swissrets/blob/master/schema/schema.xsd) interactively.
 1. Details documentation
    - [Utilizations](./Utilizations) - Main grouping for properties
    - [Categories](./Categories) - Sub grouping properties
