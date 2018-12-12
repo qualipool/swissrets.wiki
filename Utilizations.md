@@ -1,4 +1,4 @@
-Utilizations are the main groups of properties. They're considered as the super-groups of [categories](./Categories).
+Utilizations are the main groups of properties. They're considered as the super-groups [categories](./Categories).
 
 ### Explanation
 
