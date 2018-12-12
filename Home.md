@@ -25,7 +25,7 @@ SwissRETS is currently within the suggestion stage.
 1. Go to the [new issue page](https://github.com/qualipool/swissrets/issues/new/choose)
 1. Make sure you fill only a **single topic** per issue
 1. Choose your template
-1. Please use english
+1. Please write in English
 1. Submit
 
 ## Contributing
