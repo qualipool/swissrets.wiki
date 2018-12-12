@@ -10,7 +10,7 @@ SwissRETS is currently within the suggestion stage.
 
 ## Using SwissRETS
 1. Generated [documentation](https://swissrets.ch/docs/noNamespace/)
-1. The [schema/schema.xsd](https://github.com/qualipool/swissrets/blob/master/schema/schema.xsd) interactively.
+1. The [schema/schema.xsd](https://github.com/qualipool/swissrets/blob/master/schema/schema.xsd)
 1. Details documentation
    - [Utilizations](./Utilizations) - Main grouping for properties
    - [Categories](./Categories) - Sub grouping properties
