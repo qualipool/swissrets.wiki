@@ -16,6 +16,7 @@ SwissRETS is currently within the suggestion stage.
    - [Categories](./Categories) - sub groups of properties
    - TODO [Availability](./Availability) of properties
    - TODO [SIA-areas](./SIA-areas) - area definitions according to [SIA 416](http://www.svkg.ch/)
+1. Check out the [examples](https://github.com/qualipool/swissrets/tree/master/examples)
 1. [Changelog](https://github.com/qualipool/swissrets/releases)  
    Complete release history and migration paths for braking changes
 1. [FAQ](FAQ)  
